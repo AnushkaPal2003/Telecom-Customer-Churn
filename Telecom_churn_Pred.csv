@@ -1,0 +1,9 @@
+Method used,Accuracy
+LogisticRegression,0.7975354724894707
+DecisionTreeClassifier,0.7644359450665639
+RandomForestClassifier,0.8360722651572239
+KNeighborsClassifier,0.7945167329676557
+XGBClassifier,0.8270093288704299
+GaussianNB,0.7443815023161534
+SVC,0.7983820514168551
+VotingClassifier,0.8255610757700553
