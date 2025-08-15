@@ -59,7 +59,7 @@ Anushka — Aspiring Data Scientist passionate about storytelling through dashbo
 ## 📬 Contact
 For questions or collaboration, feel free to reach out via GitHub or LinkedIn.
 
-- 📁 Project Repository: [Telecom Churn Prediction](https://github.com/AnushkaPal2003/Boston-House-Price-Prediction)
+- 📁 Project Repository: [Telecom Churn Prediction]https://github.com/AnushkaPal2003/Telecom-Customer-Churn
 - 👤 GitHub Profile: [AnushkaPal2003](https://github.com/AnushkaPal2003)
 - 💼 LinkedIn: [Anushka Pal](https://www.linkedin.com/in/anushka-pal-a677731ba)
 - 📧 Email: palanushka416@gmail.com
