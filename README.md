@@ -63,3 +63,4 @@ For questions or collaboration, feel free to reach out via GitHub or LinkedIn.
 - 👤 GitHub Profile: [AnushkaPal2003](https://github.com/AnushkaPal2003)
 - 💼 LinkedIn: [Anushka Pal](https://www.linkedin.com/in/anushka-pal-a677731ba)
 - 📧 Email: palanushka416@gmail.com
+- 📊 Streamlit : [Streamlit Deployment](https://telecom-customer-churn-3butf3k3uxse6keerjjfsy.streamlit.app/)
